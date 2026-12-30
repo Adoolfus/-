@@ -1212,8 +1212,14 @@
     // 7. FIREBASE INITIALIZATION & GLOBAL STATE
     // =========================================================================
     const appId = typeof __app_id !== "undefined" ? __app_id : "family-daily-quiz-app";
-    const firebaseConfig = typeof __firebase_config !== "undefined" ? JSON.parse(__firebase_config) : null;
-
+    const firebaseConfig = {
+  apiKey: "AIzaSyBEP5K0OH1zbHlCHGM4EDlWcf2dzV-9vow",
+  authDomain: "clash-of-family-98.firebaseapp.com",
+  projectId: "clash-of-family-98",
+  storageBucket: "clash-of-family-98.firebasestorage.app",
+  messagingSenderId: "669115193248",
+  appId: "1:669115193248:web:d6b901e366f02eaf21b6c5"
+};
     let db = null;
     let auth = null;
     let fbUser = null;
